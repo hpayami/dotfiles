@@ -1,0 +1,12 @@
+<svg width="17" height="10" viewBox="0 0 17 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="2.5" cy="5.5" r="2.5" fill="black"/>
+<circle cx="12" cy="5" r="5" fill="url(#paint0_linear_263_1233)"/>
+<defs>
+<linearGradient id="paint0_linear_263_1233" x1="6" y1="1.5" x2="17" y2="9" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF3D00"/>
+<stop offset="0.357836" stop-color="#FF6B00"/>
+<stop offset="0.636741" stop-color="#FF0000"/>
+<stop offset="0.977083" stop-color="#FF005C"/>
+</linearGradient>
+</defs>
+</svg>

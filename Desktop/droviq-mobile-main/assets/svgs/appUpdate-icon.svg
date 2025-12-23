@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <!-- Circle background -->
+  <circle cx="12" cy="12" r="11" fill="#7733F4" />
+  
+  <!-- Update arrow -->
+  <path d="M12 6v8M8 11l4 4l4-4" 
+        stroke="white" 
+        stroke-width="2.5" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"
+        fill="none" />
+  
+  <!-- Bottom line indicating download/update completion -->
+  <line x1="7" y1="18" x2="17" y2="18" 
+        stroke="white" 
+        stroke-width="2.5" 
+        stroke-linecap="round" />
+  
+  <!-- Subtle outer ring for depth -->
+  <circle cx="12" cy="12" r="11" fill="none" stroke="white" stroke-width="0.5" opacity="0.3" />
+</svg>
